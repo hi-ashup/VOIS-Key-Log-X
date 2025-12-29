@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+env/
+.env
+
+# Project Specific Logs (Do not share personal keystrokes!)
+logs.txt
+logs.json
+
+# Operating System Files
+.DS_Store
+Thumbs.db

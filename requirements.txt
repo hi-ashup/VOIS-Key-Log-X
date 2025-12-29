@@ -1,0 +1,6 @@
+# Core Library for capturing keystrokes
+pynput==1.7.6
+
+# Tkinter is usually pre-installed with Python, 
+# but listed here for environment documentation.
+# (Standard Library)
